@@ -1,0 +1,46 @@
+---
+layout: default
+title: Curriculum Vitae
+---
+
+<div class="resume-container">
+  <h1>{{ site.data.resume.basics.name }}</h1>
+  <p>
+    {{ site.data.resume.basics.location }} ·
+    {{ site.data.resume.basics.phone }} ·
+    <a href="mailto:{{ site.data.resume.basics.email }}">{{ site.data.resume.basics.email }}</a>
+  </p>
+  <p>
+    <a href="{{ site.data.resume.basics.linkedin }}" target="_blank">LinkedIn</a>
+  </p>
+
+  <h2>Profile</h2>
+  <p>{{ site.data.resume.basics.summary }}</p>
+
+  <h2>Experience</h2>
+  {% for job in site.data.resume.experience %}
+    <div class="resume-entry">
+      <h3>{{ job.position }} — {{ job.company }}</h3>
+      <p><em>{{ job.location }} · {{ job.dates }}</em></p>
+      <ul>
+        {% for point in job.highlights %}
+          <li>{{ point }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  {% endfor %}
+
+  <h2>Education</h2>
+  {% for edu in site.data.resume.education %}
+    <div class="resume-entry">
+      <h3>{{ edu.degree }}</h3>
+      <p>{{ edu.institution }} · {{ edu.dates }}</p>
+      <ul>
+        {% for detail in edu.details %}
+          <li>{{ detail }}</li>
+        {% endfor %}
+      </ul>
+      <p><strong>Awards:</strong> {{ edu.awards | join: ", " }}</p>
+    </div>
+  {% endfor %}
+</div>

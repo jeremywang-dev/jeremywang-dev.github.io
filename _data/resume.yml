@@ -1,0 +1,60 @@
+basics:
+  name: "Xiaojie (Jeremy) Wang"
+  location: "Victoria, BC"
+  phone: "(250) 589-8079"
+  email: "jeremy.wang.career@gmail.com"
+  linkedin: "https://www.linkedin.com/in/xiaojie-jeremy-wang"
+  summary: >-
+    A dedicated and organized professional whose core experience stems from serving as a Teaching Assistant for a 150+ student cohort at a top global university. This role, complemented by six years of interdisciplinary training in computer science and business, has cultivated a robust skill set in technology support, administrative coordination, and stakeholder communication.
+
+competencies:
+  - "Learning Management Systems Proficiency (Canvas, Brightspace)"
+  - "Technical Support & Troubleshooting"
+  - "Data Integrity & Privacy Compliance"
+  - "Stakeholder Communication"
+  - "Organization & Problem-Solving"
+
+experience:
+  - company: "Canadian Tire"
+    position: "Floor Service Associate & Warehouse Receiving Associate"
+    location: "Victoria, BC"
+    dates: "Feb 2025 – Present"
+    highlights:
+      - "Mastered WMS database system to maintain accuracy of 30,000+ records."
+      - "Provided frontline customer support with solutions-oriented communication."
+
+  - company: "The Hong Kong University of Science and Technology"
+    position: "Teaching Assistant"
+    location: "Hong Kong"
+    dates: "Sep 2022 – Sep 2024"
+    highlights:
+      - "Administered Canvas LMS for 150+ student cohort, ensuring seamless delivery."
+      - "Provided technical troubleshooting for OS setup and PostgreSQL databases."
+      - "Managed sensitive academic records strictly adhering to privacy protocols."
+      - "Developed data analysis workshops to improve student engagement."
+
+  - company: "Sportopia Ltd."
+    position: "Consultant & Administrative Intern"
+    location: "Hong Kong"
+    dates: "Dec 2021 – Feb 2022"
+    highlights:
+      - "Built Excel dashboards for budget analysis and financial planning."
+      - "Coordinated event logistics and technical setup for program execution."
+
+education:
+  - institution: "The Hong Kong University of Science and Technology"
+    degree: "Master of Philosophy in Decision Analytics"
+    dates: "2018 – 2024"
+    details:
+      - "BEng in Decision Analytics (First Class Honours; Top 3%)"
+      - "Double Major: Computer Science; Minor: Business"
+    awards:
+      - "Dean’s List"
+      - "Principal’s Honors List"
+      - "AEON Credit Service Scholarship"
+
+projects:
+  - title: "MPhil Research Project"
+    description: "Collaborated with faculty to integrate theoretical models with empirical data. Developed an interactive data visualization dashboard for the INFORMS conference."
+  - title: "Warehouse Operations Consulting (Kerry Logistics)"
+    description: "Led a 3-person team to analyze administrative processes. Implemented a solution digitizing handwritten records, reducing errors by 30%."
